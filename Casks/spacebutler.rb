@@ -1,6 +1,6 @@
 cask "spacebutler" do
-  version "0.1.5"
-  sha256 "8ca0a2ff6332136ba5d7bb68e8991392b7e153df1abe2d1085dd27e865506549"
+  version "0.1.6"
+  sha256 "24e92488a105eeee01f60f801620f7771335d9a3beea5ebc71cd7283ce091537"
 
   url "https://dl.medialantern.com/spacebutler/releases/#{version}/SpaceButler-#{version}-universal.dmg"
   name "SpaceButler"
